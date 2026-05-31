@@ -55,7 +55,7 @@ public class LicensePageActivity extends AppCompatActivity {
         String mobileNumber = strSplit[0];
         String licenseNumber = strSplit[1];
 
-        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://digitalvehicle-66b90-default-rtdb.firebaseio.com/");
+        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://smart-ride-b5966-default-rtdb.firebaseio.com/");
         DatabaseReference reference = rootNode.getReference("Licenses");
         Query checkUser = reference.orderByChild("licenseNo").equalTo(licenseNumber);
         checkUser.addListenerForSingleValueEvent(new ValueEventListener() {

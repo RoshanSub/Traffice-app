@@ -69,7 +69,7 @@ public class ScanBarCodeBluebookActivity extends AppCompatActivity implements ZX
         String bluebookNumber = strSplit[1];
         //BluebookPageActivity.scantext.setText(rawResult.getText());
 
-        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://digitalvehicle-66b90-default-rtdb.firebaseio.com");
+        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://smart-ride-b5966-default-rtdb.firebaseio.com/");
         DatabaseReference reference = rootNode.getReference("bluebooks");
         //Query
         Query checkUser = reference.orderByChild("vehicleNo").equalTo(bluebookNumber);

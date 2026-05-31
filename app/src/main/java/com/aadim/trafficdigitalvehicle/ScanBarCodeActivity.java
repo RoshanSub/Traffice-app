@@ -62,7 +62,7 @@ public class ScanBarCodeActivity extends AppCompatActivity implements ZXingScann
         String seperated[] = result.split("by");
         //String part1 = seperated[0];
         String part2 = seperated[1];
-        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://digitalvehicle-66b90-default-rtdb.firebaseio.com");
+        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://smart-ride-b5966-default-rtdb.firebaseio.com/");
         DatabaseReference reference = rootNode.getReference("Licenses");
         //Query
         Query checkUser = reference.orderByChild("licenseNo").equalTo(part2);

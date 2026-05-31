@@ -99,7 +99,7 @@ public class LoginActivity extends AppCompatActivity {
         final String userEnteredID = trafficID.getEditText().getText().toString();
         final String userEnteredPassword = password.getEditText().getText().toString();
 
-        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://digitalvehicle-66b90-default-rtdb.firebaseio.com");
+        FirebaseDatabase rootNode = FirebaseDatabase.getInstance("https://smart-ride-b5966-default-rtdb.firebaseio.com/");
         DatabaseReference reference = rootNode.getReference("Traffic Users");
         //Query
         Query checkUser = reference.orderByChild("ID").equalTo(userEnteredID);
